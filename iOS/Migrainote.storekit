@@ -1,0 +1,40 @@
+{
+  "identifier" : "Migrainote",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {},
+  "subscriptionGroups" : [
+    {
+      "id" : "MIGRAINOTE_PRO_GROUP",
+      "localizations" : [],
+      "name" : "Migrainote Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "1.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "MIGRAINOTE_PRO_MONTHLY",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Trigger Report + PDF Export",
+              "displayName" : "Migrainote Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.shimondeitel.headachetracker.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Migrainote Pro Monthly",
+          "subscriptionGroupID" : "MIGRAINOTE_PRO_GROUP",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
